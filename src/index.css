@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #dff9fb; color: #2d3436; }
+main { display: flex; justify-content: center; padding: 40px 16px; }
+.lista { width: 100%; max-width: 440px; background: #fff; padding: 24px; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+h2 { margin-top: 0; text-align: center; }
+form { display: flex; gap: 8px; }
+input[type="text"] { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 8px; font-size: 15px; }
+button { padding: 8px 14px; border: none; border-radius: 8px; background: #22a6b3; color: #fff; cursor: pointer; font-size: 14px; }
+button:hover { opacity: .85; }
+.eliminar { background: #eb4d4b; }
+.aviso { color: #eb4d4b; font-size: 14px; margin: 8px 0 0; }
+.vacio { text-align: center; color: #95a5a6; margin-top: 24px; }
+ul { list-style: none; padding: 0; margin: 20px 0 10px; }
+li { display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #eee; }
+li label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+li.comprado label { text-decoration: line-through; color: #95a5a6; }
+.resumen { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: #636e72; }
